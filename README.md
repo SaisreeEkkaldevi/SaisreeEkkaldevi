@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Saisree Ekkaldevi  
 
-<!--
-**SaisreeEkkaldevi/SaisreeEkkaldevi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!  
+I’m a budding **Data Analyst / Business Intelligence Engineer** with strong skills in **SQL, Python, Tableau, and Data Visualization**.  
+I enjoy solving business problems through data and turning insights into action.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects  
+
+### 1. Target SQL Business Case Study  
+- 📊 Analyzed **100k+ e-commerce orders** from Target Brazil (2016–2018).  
+- 🔎 Explored **customer trends, seasonality, freight analysis, delivery times, and payment behavior**.  
+- 📑 [Read the full case study (PDF)]
+https://github.com/SaisreeEkkaldevi/Target-SQL-Business-Case
+- 🛠️ Tools: BigQuery (SQL), Tableau Public, Excel  
+
+
+## 🧰 Skills & Tools  
+- **Languages**: SQL, Python (Pandas, NumPy)  
+- **Visualization**: Tableau, Excel  
+- **Databases**: BigQuery, MySQL  
+- **Analytics**: Business Intelligence, Data Cleaning, EDA, Reporting  
+
+
+## 🌱 Current Goals  
+- Preparing for **Business Intelligence Engineer roles**  
+- Building more case studies & dashboards for my data portfolio  
+- Learning advanced analytics & product insights  
+
+
+✨ Thanks for visiting my profile!  
+📫 Let’s connect: [LinkedIn]: | [Email]:
